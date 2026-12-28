@@ -6,7 +6,7 @@
 use std::collections::HashMap;
 
 fn fruit_basket() -> HashMap<String, u32> {
-    // TODO: 声明哈希表。
+    // 声明哈希表。
     let mut basket = HashMap::new();
 
     // 已经给你准备好了两根香蕉 :)

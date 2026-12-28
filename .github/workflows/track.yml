@@ -91,8 +91,8 @@ jobs:
 
       - name: Commit badge & tracking
         run: |
-          git config user.name "GitHub Actions"
-          git config user.email "actions@github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md tracking.md
           if [ "${{ steps.compare.outputs.status }}" = "NEED_UPDATE" ]; then
             git commit -m "track: 上游翻译内容更新，等待同步（${{ steps.compare.outputs.count }} 个提交）" || echo "no changes"

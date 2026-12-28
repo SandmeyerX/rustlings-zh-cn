@@ -6,7 +6,7 @@
 >新版 Rustlings 的 README 文件移除了以下内容，取而代之的是网站链接：[Rustlings](https://rustlings.rust-lang.org) 🦀
 >这里为了直观地展示安装步骤，保留了原版内容的翻译
 
-**🔥 什么？Rustlings [在线网站](https://rustlings.freedev.app/) 更新了！Ferris，我们走 🦀**
+**🔥 什么？Rustlings [中文在线网站](https://rustlings.freedev.app/) 更新了！Ferris，我们走 🦀**
 
 
 欢迎使用 Rustlings 练习题简体中文版 😃
